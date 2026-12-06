@@ -19,7 +19,7 @@ PLATES = OUTPUT / "3mf"
 NS = "http://schemas.microsoft.com/3dmanufacturing/core/2015/02"
 XML.register_namespace("", NS)
 COLOR_NAMES = {"greige": "Warm greige", "white": "Warm white",
-               "red": "Brick red", "slate": "Slate"}
+               "red": "Brick red", "slate": "Slate blue-gray"}
 NONSTRUCTURAL = {"window", "bay", "porch", "chimney", "coupon"}
 PLATE_SIZE = 210
 SPACE = 6
@@ -201,7 +201,8 @@ def main():
 
     openscad(OUTPUT / "assembled-reference.3mf", "-O", "export-3mf/material-type=basematerial")
     openscad(OUTPUT / "wall-adapter-165.1mm.dxf", "-D", 'part="wall-plate-dxf"')
-    out_index = {"units": "mm", "palette": colors, "digital_checks": checks,
+    out_index = {"units": "mm", "palette": colors, "palette_names": COLOR_NAMES,
+                 "digital_checks": checks,
                  "parts": [{**{k: p[k] for k in ("name", "quantity", "color")},
                             "bounds": [round(value, 3) for value in p["bounds"]]}
                            for p in parts], "plates": plate_index}

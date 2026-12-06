@@ -6,6 +6,12 @@
     "red": "#91433c",
     "slate": "#414d57"
   },
+  "palette_names": {
+    "greige": "Warm greige",
+    "white": "Warm white",
+    "red": "Brick red",
+    "slate": "Slate blue-gray"
+  },
   "digital_checks": [
     "audit-mail",
     "audit-lid"

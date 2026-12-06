@@ -9,7 +9,9 @@ Use dry outdoor-grade PETG and the AD5X profile for your nozzle and build surfac
 | Warm greige · #BCB2A4 | Lap siding, back panels, bay body and entry pediment |
 | Warm white · #F3EDE1 | Fascia, trim, window frames, garage door, lid pull and chimney cap |
 | Brick red · #91433C | Brick courses, shutters, entry door and chimney |
-| Dark slate · #414D57 | Roofs, seam covers, raised racks, glazing and steps |
+| Slate blue-gray · #414D57 | Window panes (all glazing files), roofs, seam covers, raised racks and steps |
+
+Print the window panes in slate blue-gray and the window frames in warm white. The panes share the roof's filament in the four-color kit.
 
 | Slicer setting | Starting point |
 | --- | --- |
