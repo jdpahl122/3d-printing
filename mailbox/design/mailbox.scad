@@ -8,6 +8,7 @@ show_mail = false;
 include <parameters.scad>
 include <shell.scad>
 include <architecture.scad>
+include <parts.scad>
 
 $fn = 28;
 pw = body_width / bays;
@@ -79,6 +80,7 @@ module assembly(mode="closed") {
         lid(apart);
         if (show_hardware) moving_hinge(apart);
     }
+    if (show_hardware && !apart) closure_refs(lift);
     if (show_mail && mode == "open")
         color(paper) box((body_width-mail_size.x)/2,59,102,
                          mail_size.x,mail_trial_thickness,mail_size.y);
@@ -94,9 +96,30 @@ module section() {
         box(cut,62,tray_top,mail_size.x/2,mail_trial_thickness,mail_size.y);
 }
 
-if (part == "assembly") assembly();
+if (part == "manifest") {
+    for(entry=parts) echo(entry);
+} else if (part == "assembly") assembly();
 else if (part == "open") assembly("open");
 else if (part == "exploded") assembly("exploded");
 else if (part == "section") section();
 else if (part == "interface") mount_hardware();
+else if (part == "wall-plate-dxf")
+    projection() rotate([-90,0,0])
+        translate([-mount_plate_x(),0,-mount_anchor_z+plate_height/2]) mount_wall_plate();
+else if (part == "audit-mail") intersection() {
+    assembly("open");
+    box((body_width-mail_size.x)/2,59,tray_top+0.03,
+        mail_size.x,mail_trial_thickness,570);
+}
+else if (part == "audit-lid") intersection() {
+    union() {
+        body_finish();
+        fixed_hinge(show_barrel=false);
+    }
+    union() for(a=[1,3,6,12,18,25,36,48,60,roof_open_angle])
+        around([0,hinge_axis_y,hinge_z],[-a,0,0]) {
+            lid();
+            moving_hinge();
+        }
+}
 else print_part(part);

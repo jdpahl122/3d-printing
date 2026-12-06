@@ -1,0 +1,885 @@
+{
+  "units": "mm",
+  "palette": {
+    "greige": "#bcb2a4",
+    "white": "#f3ede1",
+    "red": "#91433c",
+    "slate": "#414d57"
+  },
+  "digital_checks": [
+    "audit-mail",
+    "audit-lid"
+  ],
+  "parts": [
+    {
+      "name": "front-brick-L",
+      "quantity": 1,
+      "color": "red",
+      "bounds": [
+        151.825,
+        167.825,
+        4.0
+      ]
+    },
+    {
+      "name": "front-brick-C",
+      "quantity": 1,
+      "color": "red",
+      "bounds": [
+        151.65,
+        167.825,
+        4.0
+      ]
+    },
+    {
+      "name": "front-brick-R",
+      "quantity": 1,
+      "color": "red",
+      "bounds": [
+        151.825,
+        167.825,
+        4.0
+      ]
+    },
+    {
+      "name": "front-siding-L",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        151.825,
+        179.825,
+        4.0
+      ]
+    },
+    {
+      "name": "front-siding-C",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        151.65,
+        179.825,
+        4.0
+      ]
+    },
+    {
+      "name": "front-siding-R",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        151.825,
+        179.825,
+        4.0
+      ]
+    },
+    {
+      "name": "back-lower-L",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        151.825,
+        167.825,
+        4.0
+      ]
+    },
+    {
+      "name": "back-lower-C",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        151.65,
+        167.825,
+        4.0
+      ]
+    },
+    {
+      "name": "back-lower-R",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        151.825,
+        167.825,
+        4.0
+      ]
+    },
+    {
+      "name": "back-upper-L",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        151.825,
+        179.825,
+        4.0
+      ]
+    },
+    {
+      "name": "back-upper-C",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        151.65,
+        179.825,
+        4.0
+      ]
+    },
+    {
+      "name": "back-upper-R",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        151.825,
+        179.825,
+        4.0
+      ]
+    },
+    {
+      "name": "left-brick",
+      "quantity": 1,
+      "color": "red",
+      "bounds": [
+        140.0,
+        167.825,
+        4.0
+      ]
+    },
+    {
+      "name": "left-siding",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        140.0,
+        179.825,
+        4.0
+      ]
+    },
+    {
+      "name": "right-brick",
+      "quantity": 1,
+      "color": "red",
+      "bounds": [
+        140.0,
+        167.825,
+        4.0
+      ]
+    },
+    {
+      "name": "right-siding",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        140.0,
+        179.825,
+        4.0
+      ]
+    },
+    {
+      "name": "floor-L",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        147.825,
+        140.0,
+        4.0
+      ]
+    },
+    {
+      "name": "floor-C",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        151.65,
+        140.0,
+        4.0
+      ]
+    },
+    {
+      "name": "floor-R",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        147.825,
+        140.0,
+        4.0
+      ]
+    },
+    {
+      "name": "mail-floor-rack",
+      "quantity": 3,
+      "color": "slate",
+      "bounds": [
+        139.0,
+        119.0,
+        9.0
+      ]
+    },
+    {
+      "name": "rim-front-back",
+      "quantity": 6,
+      "color": "white",
+      "bounds": [
+        152.0,
+        9.6,
+        9.0
+      ]
+    },
+    {
+      "name": "rim-sides",
+      "quantity": 2,
+      "color": "white",
+      "bounds": [
+        132.0,
+        9.6,
+        9.0
+      ]
+    },
+    {
+      "name": "main-roof-L",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        158.825,
+        172.0,
+        13.414
+      ]
+    },
+    {
+      "name": "main-roof-C",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        151.65,
+        172.0,
+        13.414
+      ]
+    },
+    {
+      "name": "main-roof-R",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        158.825,
+        172.0,
+        13.414
+      ]
+    },
+    {
+      "name": "main-roof-seam-cap",
+      "quantity": 2,
+      "color": "slate",
+      "bounds": [
+        25.0,
+        172.236,
+        1.65
+      ]
+    },
+    {
+      "name": "main-front-eave-end",
+      "quantity": 2,
+      "color": "white",
+      "bounds": [
+        159.0,
+        12.0,
+        5.1
+      ]
+    },
+    {
+      "name": "main-front-eave-center",
+      "quantity": 2,
+      "color": "white",
+      "bounds": [
+        39.0,
+        12.0,
+        5.1
+      ]
+    },
+    {
+      "name": "main-side-eave",
+      "quantity": 2,
+      "color": "white",
+      "bounds": [
+        151.4,
+        12.0,
+        5.1
+      ]
+    },
+    {
+      "name": "roof-pull",
+      "quantity": 1,
+      "color": "white",
+      "bounds": [
+        74.0,
+        16.0,
+        10.0
+      ]
+    },
+    {
+      "name": "upper-sash-frame",
+      "quantity": 2,
+      "color": "white",
+      "bounds": [
+        89.0,
+        67.0,
+        2.9
+      ]
+    },
+    {
+      "name": "upper-sash-glazing",
+      "quantity": 2,
+      "color": "slate",
+      "bounds": [
+        88.45,
+        66.45,
+        1.8
+      ]
+    },
+    {
+      "name": "upper-shutter",
+      "quantity": 4,
+      "color": "red",
+      "bounds": [
+        17.0,
+        67.0,
+        2.65
+      ]
+    },
+    {
+      "name": "wing-sash-frame",
+      "quantity": 1,
+      "color": "white",
+      "bounds": [
+        80.0,
+        54.0,
+        2.9
+      ]
+    },
+    {
+      "name": "wing-sash-glazing",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        79.45,
+        53.45,
+        1.8
+      ]
+    },
+    {
+      "name": "wing-shutter",
+      "quantity": 2,
+      "color": "red",
+      "bounds": [
+        17.0,
+        54.0,
+        2.65
+      ]
+    },
+    {
+      "name": "bay-core",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        163.0,
+        145.0,
+        23.0
+      ]
+    },
+    {
+      "name": "bay-siding",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        95.0,
+        50.0,
+        2.4
+      ]
+    },
+    {
+      "name": "bay-center-frame",
+      "quantity": 1,
+      "color": "white",
+      "bounds": [
+        95.0,
+        83.0,
+        2.9
+      ]
+    },
+    {
+      "name": "bay-center-glazing",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        94.45,
+        82.45,
+        1.8
+      ]
+    },
+    {
+      "name": "bay-side-frame",
+      "quantity": 2,
+      "color": "white",
+      "bounds": [
+        32.0,
+        83.0,
+        2.9
+      ]
+    },
+    {
+      "name": "bay-side-glazing",
+      "quantity": 2,
+      "color": "slate",
+      "bounds": [
+        31.45,
+        82.45,
+        1.8
+      ]
+    },
+    {
+      "name": "bay-eave",
+      "quantity": 1,
+      "color": "white",
+      "bounds": [
+        173.0,
+        34.0,
+        4.4
+      ]
+    },
+    {
+      "name": "bay-roof",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        173.0,
+        34.0,
+        18.0
+      ]
+    },
+    {
+      "name": "entry-door",
+      "quantity": 1,
+      "color": "red",
+      "bounds": [
+        58.0,
+        120.0,
+        2.8
+      ]
+    },
+    {
+      "name": "entry-storm-frame",
+      "quantity": 1,
+      "color": "white",
+      "bounds": [
+        50.0,
+        112.0,
+        2.9
+      ]
+    },
+    {
+      "name": "entry-storm-glazing",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        49.45,
+        111.45,
+        1.8
+      ]
+    },
+    {
+      "name": "entry-gable",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        131.0,
+        43.0,
+        2.8
+      ]
+    },
+    {
+      "name": "entry-gable-trim",
+      "quantity": 1,
+      "color": "white",
+      "bounds": [
+        131.0,
+        46.0,
+        2.8
+      ]
+    },
+    {
+      "name": "entry-roof",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        135.0,
+        49.0,
+        36.0
+      ]
+    },
+    {
+      "name": "entry-post",
+      "quantity": 2,
+      "color": "white",
+      "bounds": [
+        10.0,
+        131.0,
+        9.0
+      ]
+    },
+    {
+      "name": "entry-step",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        131.0,
+        34.0,
+        9.7
+      ]
+    },
+    {
+      "name": "wing-front-lower",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        144.0,
+        144.825,
+        4.0
+      ]
+    },
+    {
+      "name": "wing-front-upper",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        144.0,
+        147.825,
+        4.0
+      ]
+    },
+    {
+      "name": "wing-back-lower",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        144.0,
+        144.825,
+        4.0
+      ]
+    },
+    {
+      "name": "wing-back-upper",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        144.0,
+        147.825,
+        4.0
+      ]
+    },
+    {
+      "name": "wing-side-lower",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        131.0,
+        144.825,
+        4.0
+      ]
+    },
+    {
+      "name": "wing-side-upper",
+      "quantity": 1,
+      "color": "greige",
+      "bounds": [
+        131.0,
+        147.825,
+        4.0
+      ]
+    },
+    {
+      "name": "wing-floor",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        140.0,
+        131.0,
+        4.0
+      ]
+    },
+    {
+      "name": "wing-roof",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        151.0,
+        150.0,
+        12.261
+      ]
+    },
+    {
+      "name": "wing-front-eave",
+      "quantity": 1,
+      "color": "white",
+      "bounds": [
+        151.0,
+        12.0,
+        5.1
+      ]
+    },
+    {
+      "name": "wing-side-eave",
+      "quantity": 1,
+      "color": "white",
+      "bounds": [
+        138.0,
+        12.0,
+        5.1
+      ]
+    },
+    {
+      "name": "wing-garage-door",
+      "quantity": 1,
+      "color": "white",
+      "bounds": [
+        113.0,
+        109.0,
+        2.9
+      ]
+    },
+    {
+      "name": "wing-garage-glazing",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        104.0,
+        16.0,
+        1.7
+      ]
+    },
+    {
+      "name": "chimney-brick",
+      "quantity": 1,
+      "color": "red",
+      "bounds": [
+        32.0,
+        25.0,
+        38.0
+      ]
+    },
+    {
+      "name": "chimney-cap",
+      "quantity": 1,
+      "color": "white",
+      "bounds": [
+        36.0,
+        29.0,
+        4.0
+      ]
+    },
+    {
+      "name": "calibration-fastener",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        67.0,
+        30.0,
+        4.0
+      ]
+    },
+    {
+      "name": "calibration-rim",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        29.0,
+        47.0,
+        15.0
+      ]
+    },
+    {
+      "name": "calibration-gasket",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        55.0,
+        40.0,
+        9.0
+      ]
+    },
+    {
+      "name": "calibration-hinge",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        80.0,
+        53.0,
+        6.0
+      ]
+    },
+    {
+      "name": "calibration-roof-seam",
+      "quantity": 1,
+      "color": "slate",
+      "bounds": [
+        73.65,
+        70.0,
+        4.4
+      ]
+    }
+  ],
+  "plates": {
+    "greige-01.3mf": {
+      "front-siding-L": 1
+    },
+    "greige-02.3mf": {
+      "front-siding-R": 1
+    },
+    "greige-03.3mf": {
+      "back-upper-L": 1
+    },
+    "greige-04.3mf": {
+      "back-upper-R": 1
+    },
+    "greige-05.3mf": {
+      "front-siding-C": 1
+    },
+    "greige-06.3mf": {
+      "back-upper-C": 1
+    },
+    "greige-07.3mf": {
+      "back-lower-L": 1
+    },
+    "greige-08.3mf": {
+      "back-lower-R": 1
+    },
+    "greige-09.3mf": {
+      "back-lower-C": 1
+    },
+    "greige-10.3mf": {
+      "left-siding": 1
+    },
+    "greige-11.3mf": {
+      "right-siding": 1
+    },
+    "greige-12.3mf": {
+      "wing-front-upper": 1
+    },
+    "greige-13.3mf": {
+      "wing-back-upper": 1
+    },
+    "greige-14.3mf": {
+      "wing-front-lower": 1
+    },
+    "greige-15.3mf": {
+      "wing-back-lower": 1
+    },
+    "greige-16.3mf": {
+      "wing-side-upper": 1
+    },
+    "greige-17.3mf": {
+      "wing-side-lower": 1
+    },
+    "white-01.3mf": {
+      "main-front-eave-center": 2,
+      "main-front-eave-end": 2,
+      "main-side-eave": 2,
+      "roof-pull": 1,
+      "wing-front-eave": 1,
+      "wing-garage-door": 1
+    },
+    "white-02.3mf": {
+      "rim-front-back": 6,
+      "rim-sides": 2,
+      "wing-side-eave": 1
+    },
+    "red-01.3mf": {
+      "front-brick-L": 1
+    },
+    "red-02.3mf": {
+      "front-brick-R": 1
+    },
+    "red-03.3mf": {
+      "front-brick-C": 1
+    },
+    "red-04.3mf": {
+      "left-brick": 1
+    },
+    "red-05.3mf": {
+      "right-brick": 1
+    },
+    "slate-01.3mf": {
+      "main-roof-L": 1,
+      "main-roof-seam-cap": 1,
+      "wing-garage-glazing": 1
+    },
+    "slate-02.3mf": {
+      "main-roof-R": 1,
+      "main-roof-seam-cap": 1
+    },
+    "slate-03.3mf": {
+      "main-roof-C": 1
+    },
+    "slate-04.3mf": {
+      "wing-roof": 1
+    },
+    "slate-05.3mf": {
+      "floor-C": 1
+    },
+    "slate-06.3mf": {
+      "floor-L": 1
+    },
+    "slate-07.3mf": {
+      "floor-R": 1
+    },
+    "slate-08.3mf": {
+      "wing-floor": 1
+    },
+    "slate-09.3mf": {
+      "mail-floor-rack": 1
+    },
+    "slate-10.3mf": {
+      "mail-floor-rack": 1
+    },
+    "slate-11.3mf": {
+      "mail-floor-rack": 1
+    },
+    "multi-detail-01.3mf": {
+      "bay-core": 1,
+      "chimney-cap": 1,
+      "entry-roof": 1,
+      "entry-step": 1
+    },
+    "multi-detail-02.3mf": {
+      "bay-center-frame": 1,
+      "bay-center-glazing": 1,
+      "entry-door": 1,
+      "entry-gable-trim": 1,
+      "upper-shutter": 4
+    },
+    "multi-detail-03.3mf": {
+      "bay-eave": 1,
+      "bay-roof": 1,
+      "chimney-brick": 1,
+      "entry-gable": 1,
+      "upper-sash-frame": 2,
+      "wing-shutter": 2
+    },
+    "multi-detail-04.3mf": {
+      "bay-side-frame": 1,
+      "bay-siding": 1,
+      "entry-post": 1,
+      "entry-storm-frame": 1,
+      "entry-storm-glazing": 1,
+      "upper-sash-glazing": 2
+    },
+    "multi-detail-05.3mf": {
+      "bay-side-frame": 1,
+      "bay-side-glazing": 2,
+      "entry-post": 1,
+      "wing-sash-frame": 1,
+      "wing-sash-glazing": 1
+    },
+    "calibration-01.3mf": {
+      "calibration-fastener": 1,
+      "calibration-gasket": 1,
+      "calibration-hinge": 1,
+      "calibration-rim": 1,
+      "calibration-roof-seam": 1
+    }
+  }
+}
