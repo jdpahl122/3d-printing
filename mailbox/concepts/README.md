@@ -1,6 +1,6 @@
 # Architectural replica mailbox concepts
 
-**Recommend B, the lift-up roof, if the mounting position gives a comfortable reach above the box.** It opens the full width of the main house, retains the brick façade as a fixed surface, and uses one moving assembly. The handrail and door trim make the forward sweep of A and rightward travel of C more consequential at this site.
+**Recommend B, the lift-up roof.** It opens the full width of the main house, retains the brick façade as a fixed surface, and uses one moving assembly. The owner confirmed the mounting location has no clearance concerns.
 
 ![Closed and open comparison of the three mailbox concepts](previews/comparison.png)
 
@@ -34,18 +34,19 @@ Closed bounding dimensions from the current CAD, rounded up to the nearest milli
 | A and B | 451 mm | 305 mm | 137 mm |
 | C | 451 mm | 306 mm | 163 mm |
 
-Each model uses a flat **9 × 12 in (229 × 305 mm)** envelope as its design target. The rendered sample is 6 mm thick. Final usable capacity will depend on the seal, hinge, tray and hardware clearances. If the measured brick opening is narrower than the concept, the first option is to compress the decorative garage wing while protecting the clear mail opening.
+The existing mailbox body measures **17 × 13 × 6 in** (width × height × depth), excluding projections such as the steps. The preferred capacity is now **17 × 13 in (432 × 330 mm) flat**. The concept images above show the earlier 9 × 12 in envelope.
+
+For a roomier version of B, budget roughly **440 mm of clear opening width and 340 mm of clear storage height**. Retaining the garage wing and the photographed proportions puts the initial assembled size estimate near **24 in wide × 16 in tall**, including the chimney. Final dimensions depend on the gasket, hinge and interior supports. The printer's 210 mm target applies to each module. For this wider version, budget at least three modules across the main roof and keep the body depth near the current 6 in as a starting point.
 
 The four preliminary PETG colors are warm greige for siding, warm white for trim and the garage door, muted brick red for brick and shutters, and dark slate for the roofs and glazing. Relief separates the brick courses and shutter louvers without adding more filament colors. Use separate face-down or flat-printed trim and glazing pieces where practical. Start with 3.6 mm nominal shell walls and divide the shell and roof into parts within 210 × 210 × 210 mm. Locate panel joints along the brick-to-siding transition, corner trim and shingle courses.
 
-For B, the proposed weather details are an overlapping roof skirt, a recessed gasket inside the drip line, rear flashing over the hinge, and an outward-draining channel below a raised mail floor. A concealed rear bracket would carry the masonry mounting hardware. A removable stainless hinge pin and replaceable latch would allow the moving parts to be serviced. These details need to be modeled against the site measurements before selecting hardware or printing joint samples.
+For B, the proposed weather details are an overlapping roof skirt, a recessed gasket inside the drip line, rear flashing over the hinge, and an outward-draining channel below a raised mail floor. The CAD should accept off-the-shelf stainless hinges on accessible, mechanically fastened pads. Allow for a concealed metal mounting bracket and commercial masonry anchors. Fit the mounting pads to the selected hardware's published hole pattern and leave access to remove and replace it.
 
-## What to measure before detailing
+## Open decisions before detailing
 
-1. Existing mailbox width, height and projection. Record the usable brick width between trim, room above the mailbox, the location of the handrail below it, and how far the box may project into the walkway.
-2. Largest mail item that must fit flat, including its thickness.
-3. Whether new mounting holes are possible. For hole reuse, measure center-to-center spacing and record their locations relative to the trim. Note how often wind-driven rain or snow reaches the mailbox.
-4. An angled roof photograph if the real main-roof profile should be reproduced as part of the final design.
+1. Select A, B or C. The existing body dimensions, flat mail footprint and absence of clearance concerns are confirmed.
+2. Confirm the maximum thickness of the largest mail item.
+3. Confirm whether to reuse the existing holes and whether wind-driven rain or snow routinely reaches the mailbox. For hole reuse, measure center-to-center spacing and their locations relative to the trim.
 
 ## OpenSCAD source
 
